@@ -82,5 +82,11 @@
     "url": "https://fadehost.com/telegram-bot-hosting/",
     "status": "working",
     "remark": "1 free bot, 256 MB RAM, 1 GB traffic a day, deploys from GitHub, Python or Node, no card needed."
+  },
+  {
+    "name": "Deployka",
+    "url": "https://deployka.dev/en/free-telegram-bot-hosting",
+    "status": "working",
+    "remark": "1 bot, 128 MB RAM, 256 MB storage, no card. Free for up to 30 days; slot is reclaimed after 7 idle days. Python or Node.js from a ZIP or GitHub."
   }
 ]
