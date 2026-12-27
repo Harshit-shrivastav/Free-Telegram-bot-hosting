@@ -82,5 +82,11 @@
     "url": "https://fadehost.com/telegram-bot-hosting/",
     "status": "working",
     "remark": "1 free bot, 256 MB RAM, 1 GB traffic a day, deploys from GitHub, Python or Node, no card needed."
+  },
+  {
+    "name": "Simafri Free VPS",
+    "url": "https://www.simafri.com/en/free-vps/",
+    "status": "working",
+    "remark": "Full Linux VPS with root SSH and Docker: 0.5 vCPU, 512 MB RAM + 512 MB swap, 3 GB NVMe, public IPv6, no card, no sleep. Needs your own domain and website: one VPS per domain, project review, waiting list, and a \"Powered by Simafri VPS\" link on the home page."
   }
 ]
